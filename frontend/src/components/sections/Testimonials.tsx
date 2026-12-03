@@ -4,14 +4,14 @@ import { useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Eyebrow from "@/components/fx/Eyebrow";
 import Lines from "@/components/fx/Lines";
-import { testimonials } from "@/content/home";
+import type { Testimonial } from "@/lib/cms";
 
-export default function Testimonials() {
+export default function Testimonials({ items: testimonials }: { items: Testimonial[] }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const total = testimonials.length;
   const go = (n: number) => setIndex((n + total) % total);
-  const t = testimonials[index];
+  const t = testimonials[index % total];
 
   return (
     <section

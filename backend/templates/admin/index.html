@@ -1,0 +1,89 @@
+{% extends "admin/base.html" %}
+{% load i18n %}
+
+{% block title %}Dashboard | {{ site_title|default:"Promovis Admin" }}{% endblock %}
+
+{% block branding %}
+    {% include "unfold/helpers/site_branding.html" %}
+{% endblock %}
+
+{% block content %}
+<div class="pv-dash">
+    <header class="pv-hero">
+        <div>
+            <p class="pv-eyebrow">Promovis Marketing</p>
+            <h1 class="pv-title">{{ greeting }}, {{ request.user.first_name|default:request.user.username }}.</h1>
+            <p class="pv-sub">Here&rsquo;s what&rsquo;s happening on your website today.</p>
+        </div>
+        <a class="pv-btn" href="{{ frontend_url }}" target="_blank" rel="noopener noreferrer">
+            <span class="material-symbols-outlined">open_in_new</span>
+            View website
+        </a>
+    </header>
+
+    {% if not site_ready %}
+        <a class="pv-alert" href="{% url 'admin:website_sitesettings_changelist' %}">
+            <span class="material-symbols-outlined">info</span>
+            Start by adding your contact details. The website uses them on every page.
+        </a>
+    {% endif %}
+
+    <section class="pv-kpis">
+        {% for kpi in kpis %}
+            <a class="pv-kpi{% if kpi.accent %} pv-kpi--accent{% endif %}" href="{{ kpi.link }}">
+                <span class="material-symbols-outlined pv-kpi-icon">{{ kpi.icon }}</span>
+                <span class="pv-kpi-value">{{ kpi.value }}</span>
+                <span class="pv-kpi-label">{{ kpi.label }}</span>
+                <span class="pv-kpi-hint">{{ kpi.hint }}</span>
+            </a>
+        {% endfor %}
+    </section>
+
+    <section class="pv-grid">
+        <div class="pv-card">
+            <div class="pv-card-head">
+                <h2>Latest enquiries</h2>
+                <a href="{% url 'admin:contact_enquiry_changelist' %}">View all</a>
+            </div>
+            {% if recent_enquiries %}
+                <ul class="pv-list">
+                    {% for enquiry in recent_enquiries %}
+                        <li>
+                            <a href="{% url 'admin:contact_enquiry_change' enquiry.pk %}">
+                                <span class="pv-avatar">{{ enquiry.name|slice:":1"|upper }}</span>
+                                <span class="pv-list-main">
+                                    <strong>{{ enquiry.name }}</strong>
+                                    <small>{{ enquiry.service|default:"General enquiry" }} · {{ enquiry.created_at|date:"j M, H:i" }}</small>
+                                </span>
+                                <span class="pv-pill pv-pill--{{ enquiry.status }}">{{ enquiry.get_status_display }}</span>
+                            </a>
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <div class="pv-empty">
+                    <span class="material-symbols-outlined">inbox</span>
+                    <p>No enquiries yet. They&rsquo;ll appear here as soon as someone fills in the contact form on your website.</p>
+                </div>
+            {% endif %}
+        </div>
+
+        <div class="pv-card">
+            <div class="pv-card-head"><h2>Quick actions</h2></div>
+            <div class="pv-actions">
+                {% for item in quick_actions %}
+                    <a href="{{ item.link }}">
+                        <span class="material-symbols-outlined">{{ item.icon }}</span>
+                        {{ item.label }}
+                        <span class="material-symbols-outlined pv-arrow">arrow_forward</span>
+                    </a>
+                {% endfor %}
+            </div>
+            <p class="pv-tip">
+                <span class="material-symbols-outlined">bolt</span>
+                Changes you save here appear on the website straight away.
+            </p>
+        </div>
+    </section>
+</div>
+{% endblock %}

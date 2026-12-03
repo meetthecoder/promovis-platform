@@ -1,10 +1,21 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { ArrowUpRight, Clapperboard, Compass, Megaphone, Palette, TrendingUp } from "lucide-react";
+import {
+  ArrowUpRight,
+  Clapperboard,
+  Compass,
+  Mail,
+  Megaphone,
+  Palette,
+  Search,
+  Sparkles,
+  TrendingUp,
+} from "lucide-react";
 import Eyebrow from "@/components/fx/Eyebrow";
 import Lines from "@/components/fx/Lines";
-import { services, type ServiceIcon } from "@/content/home";
+import type { ServiceIcon } from "@/content/home";
+import type { Service } from "@/lib/cms";
 import { clamp, delay, onScrollFrame } from "@/lib/scroll";
 
 const ICONS: Record<ServiceIcon, typeof Compass> = {
@@ -13,6 +24,9 @@ const ICONS: Record<ServiceIcon, typeof Compass> = {
   megaphone: Megaphone,
   clapperboard: Clapperboard,
   palette: Palette,
+  search: Search,
+  mail: Mail,
+  sparkles: Sparkles,
 };
 
 const THEMES = [
@@ -27,7 +41,7 @@ const THEMES = [
   },
 ];
 
-export default function Services() {
+export default function Services({ services }: { services: Service[] }) {
   const cards = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
@@ -64,14 +78,14 @@ export default function Services() {
             </h2>
           </div>
           <p data-reveal="up" style={delay(200)} className="max-w-md text-lg leading-relaxed text-white/55">
-            Five disciplines under one roof, so your brand, your content and your campaigns finally
+            Every discipline under one roof, so your brand, your content and your campaigns finally
             pull in the same direction.
           </p>
         </div>
 
         <div className="mt-16 md:mt-24">
           {services.map((s, i) => {
-            const Icon = ICONS[s.icon];
+            const Icon = ICONS[s.icon] ?? Sparkles;
             const theme = THEMES[i % THEMES.length];
             return (
               <div

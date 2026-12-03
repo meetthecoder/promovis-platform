@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Inter_Tight } from "next/font/google";
 import Cursor from "@/components/fx/Cursor";
+import { SiteProvider } from "@/components/fx/SiteProvider";
 import WhatsAppButton from "@/components/fx/WhatsAppButton";
+import { getSite } from "@/lib/cms";
 import "./globals.css";
 
 const sans = Inter_Tight({
@@ -26,12 +28,15 @@ export const viewport: Viewport = {
   themeColor: "#0b0a0f",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default async function RootLayout({ children }: LayoutProps<"/">) {
+  const site = await getSite();
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${sans.variable} ${serif.variable} antialiased`}>
       <body className="bg-ink font-sans text-white selection:bg-brand selection:text-white">
-        {children}
-        <WhatsAppButton />
+        <SiteProvider value={site}>
+          {children}
+          <WhatsAppButton />
+        </SiteProvider>
         <Cursor />
         <div aria-hidden className="grain pointer-events-none fixed inset-0 z-[150]" />
       </body>

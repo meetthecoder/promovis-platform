@@ -1,5 +1,5 @@
-// All homepage copy lives here. Numbers, clients, testimonials and articles are
-// placeholders — replace them with real ones before launch.
+// Built-in copy of the site content. The live site reads everything from the Django admin;
+// this file is only used if the admin backend can't be reached.
 
 export const contact = {
   email: "contact@promovismarketing.com",
@@ -17,11 +17,12 @@ export const navLinks = [
   { label: "About", href: "/#about" },
   { label: "Services", href: "/#services" },
   { label: "Portfolio", href: "/portfolio" },
+  { label: "Insights", href: "/insights" },
   { label: "Process", href: "/#process" },
   { label: "Contact", href: "#contact" },
 ];
 
-export type SocialIcon = "instagram" | "facebook" | "linkedin" | "whatsapp";
+export type SocialIcon = "instagram" | "facebook" | "linkedin" | "whatsapp" | "youtube" | "x";
 
 export const socials: { label: string; href: string; icon: SocialIcon }[] = [
   { label: "Instagram", href: "https://www.instagram.com/promovismarketing", icon: "instagram" },
@@ -56,7 +57,15 @@ export const stats = [
   { value: 98, suffix: "%", label: "Client retention" },
 ];
 
-export type ServiceIcon = "compass" | "trending" | "megaphone" | "clapperboard" | "palette";
+export type ServiceIcon =
+  | "compass"
+  | "trending"
+  | "megaphone"
+  | "clapperboard"
+  | "palette"
+  | "search"
+  | "mail"
+  | "sparkles";
 
 export const services: {
   title: string;
@@ -206,32 +215,5 @@ export const testimonials = [
     name: "Elena Chen",
     role: "Founder",
     company: "Horizon Labs",
-  },
-];
-
-export const posts = [
-  {
-    category: "Branding",
-    title: "Why your brand needs a point of view, not just a logo",
-    read: "5 min read",
-    date: "Nov 12, 2026",
-    gradient:
-      "radial-gradient(70% 70% at 25% 25%, #b67cff 0%, transparent 60%), linear-gradient(135deg, #2a0b52, #0e0816)",
-  },
-  {
-    category: "Performance",
-    title: "The creative-first approach to paid social",
-    read: "7 min read",
-    date: "Oct 28, 2026",
-    gradient:
-      "radial-gradient(70% 70% at 75% 30%, #5eead4 0%, transparent 60%), linear-gradient(135deg, #0b2e2c, #060f12)",
-  },
-  {
-    category: "Social",
-    title: "Short-form video: a playbook for small teams",
-    read: "4 min read",
-    date: "Oct 9, 2026",
-    gradient:
-      "radial-gradient(70% 70% at 50% 75%, #ff7a45 0%, transparent 60%), linear-gradient(135deg, #3a0d1f, #120709)",
   },
 ];

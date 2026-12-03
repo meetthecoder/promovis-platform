@@ -6,9 +6,11 @@ import Link from "next/link";
 import { ArrowUp, MapPin } from "lucide-react";
 import Magnetic from "@/components/fx/Magnetic";
 import { BrandIcon } from "@/components/fx/SocialIcons";
-import { contact, navLinks, socials } from "@/content/home";
+import { useSite } from "@/components/fx/SiteProvider";
+import { navLinks } from "@/content/home";
 
 export default function Footer() {
+  const { contact, socials } = useSite();
   const [year, setYear] = useState(2026);
   useEffect(() => setYear(new Date().getFullYear()), []);
 

@@ -211,6 +211,68 @@
   transform: none;
 }
 
+/* ---------- Article body (HTML written in the admin) ---------- */
+
+.article-body {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: rgba(11, 10, 15, 0.82);
+}
+.article-body > * + * {
+  margin-top: 1.4em;
+}
+.article-body :is(h1, h2) {
+  margin-top: 2.2em;
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: var(--color-ink);
+}
+.article-body :is(h3, h4) {
+  margin-top: 1.8em;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+.article-body a {
+  color: var(--color-brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.article-body :is(ul, ol) {
+  padding-left: 1.4em;
+}
+.article-body ul {
+  list-style: disc;
+}
+.article-body ol {
+  list-style: decimal;
+}
+.article-body li + li {
+  margin-top: 0.4em;
+}
+.article-body blockquote {
+  border-left: 3px solid var(--color-brand);
+  padding-left: 1.2em;
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--color-ink);
+}
+.article-body pre {
+  overflow-x: auto;
+  border-radius: 12px;
+  background: var(--color-ink);
+  padding: 1em 1.2em;
+  color: #fff;
+  font-size: 0.9rem;
+}
+.article-body hr {
+  border-color: rgba(11, 10, 15, 0.15);
+}
+
 /* ---------- Links ---------- */
 
 .link-underline {

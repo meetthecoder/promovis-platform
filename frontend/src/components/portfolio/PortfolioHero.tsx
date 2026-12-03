@@ -1,7 +1,7 @@
 import { ArrowDown } from "lucide-react";
 import Eyebrow from "@/components/fx/Eyebrow";
 import Lines from "@/components/fx/Lines";
-import { caseStudies, type Status } from "@/content/portfolio";
+import type { CaseStudy, Status } from "@/content/portfolio";
 import { delay } from "@/lib/scroll";
 import StatusPill from "./StatusPill";
 
@@ -11,7 +11,7 @@ const legend: { status: Status; text: string }[] = [
   { status: "Drafted", text: "Created and ready, awaiting sign-off or launch." },
 ];
 
-export default function PortfolioHero() {
+export default function PortfolioHero({ caseStudies }: { caseStudies: CaseStudy[] }) {
   return (
     <section className="relative overflow-hidden bg-ink px-5 pb-28 pt-44 md:px-10 md:pb-36 md:pt-56">
       <div className="pointer-events-none absolute -right-[10vmax] -top-[10vmax] h-[55vmax] w-[55vmax] rounded-full bg-brand/20 blur-[150px]" />

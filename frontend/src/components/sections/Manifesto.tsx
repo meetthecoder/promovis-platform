@@ -3,15 +3,21 @@
 import { useEffect, useRef } from "react";
 import CountUp from "@/components/fx/CountUp";
 import Eyebrow from "@/components/fx/Eyebrow";
-import { manifesto, stats } from "@/content/home";
+import type { Stat } from "@/lib/cms";
 import { clamp, delay, onScrollFrame } from "@/lib/scroll";
 
-const words = manifesto.split(" ").map((raw) => {
-  const match = raw.match(/^\*(.+)\*$/);
-  return match ? { text: match[1], em: true } : { text: raw, em: false };
-});
+// Words wrapped in *asterisks* (as typed in the admin) are highlighted.
+const toWords = (text: string) =>
+  text
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((raw) => {
+      const match = raw.match(/^\*(.+)\*$/);
+      return match ? { text: match[1], em: true } : { text: raw, em: false };
+    });
 
-export default function Manifesto() {
+export default function Manifesto({ text, stats }: { text: string; stats: Stat[] }) {
+  const words = toWords(text);
   const textRef = useRef<HTMLParagraphElement>(null);
 
   useEffect(() => {
@@ -28,7 +34,7 @@ export default function Manifesto() {
         span.style.opacity = String(0.14 + 0.86 * clamp(lit - i));
       });
     });
-  }, []);
+  }, [text]);
 
   return (
     <section id="about" className="relative bg-ink px-5 py-28 md:px-10 md:py-44">

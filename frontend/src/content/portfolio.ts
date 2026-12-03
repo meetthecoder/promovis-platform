@@ -11,7 +11,7 @@ export type JourneyVisual =
   | {
       kind: "creatives";
       /** `image` is optional: drop an approved file into /public and reference it here. */
-      cards: { kicker: string; title: string; format: string; image?: string }[];
+      cards: { kicker: string; title: string; format: string; image?: string | null }[];
     }
   | { kind: "website"; url: string; sections: string[] }
   | { kind: "channels"; channels: string[] };
@@ -40,7 +40,7 @@ export type CaseStudy = {
   }[];
   topics: { group: string; items: string[] }[];
   standing: { label: string; value: string; status: Status }[];
-  website?: { label: string; href: string };
+  website?: { label: string; href: string } | null;
 };
 
 export const caseStudies: CaseStudy[] = [

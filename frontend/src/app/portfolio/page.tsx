@@ -5,7 +5,7 @@ import PortfolioHero from "@/components/portfolio/PortfolioHero";
 import CTA from "@/components/sections/CTA";
 import Footer from "@/components/sections/Footer";
 import Navbar from "@/components/sections/Navbar";
-import { caseStudies } from "@/content/portfolio";
+import { getCaseStudies } from "@/lib/cms";
 
 export const metadata: Metadata = {
   title: "Portfolio — Promovis Marketing",
@@ -13,12 +13,13 @@ export const metadata: Metadata = {
     "Client case studies from Promovis Marketing, told step by step: strategy, identity, content, design and web.",
 };
 
-export default function PortfolioPage() {
+export default async function PortfolioPage() {
+  const caseStudies = await getCaseStudies();
   return (
     <>
       <Navbar />
       <main>
-        <PortfolioHero />
+        <PortfolioHero caseStudies={caseStudies} />
         {caseStudies.map((study, i) => (
           <CaseStudy key={study.slug} study={study} index={i} />
         ))}

@@ -2,7 +2,8 @@
 
 import { useEffect } from "react";
 
-/** Adds `is-in` to every `[data-reveal]` element the first time it scrolls into view. */
+/** Adds `is-in` to every `[data-reveal]` element the first time it scrolls into view,
+ *  including elements that stream in after the page loads. */
 export default function RevealObserver() {
   useEffect(() => {
     const io = new IntersectionObserver(
@@ -15,8 +16,24 @@ export default function RevealObserver() {
       },
       { rootMargin: "0px 0px -8% 0px" }
     );
-    document.querySelectorAll("[data-reveal]").forEach((el) => io.observe(el));
-    return () => io.disconnect();
+    const watch = (root: ParentNode) =>
+      root.querySelectorAll("[data-reveal]:not(.is-in)").forEach((el) => io.observe(el));
+
+    watch(document);
+    const mo = new MutationObserver((mutations) => {
+      for (const m of mutations)
+        m.addedNodes.forEach((node) => {
+          if (!(node instanceof Element)) return;
+          if (node.matches("[data-reveal]:not(.is-in)")) io.observe(node);
+          watch(node);
+        });
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
+
+    return () => {
+      io.disconnect();
+      mo.disconnect();
+    };
   }, []);
 
   return null;

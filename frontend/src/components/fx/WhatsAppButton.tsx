@@ -1,7 +1,10 @@
-import { contact } from "@/content/home";
+"use client";
+
 import { BrandIcon } from "./SocialIcons";
+import { useSite } from "./SiteProvider";
 
 export default function WhatsAppButton() {
+  const { contact } = useSite();
   return (
     <a
       href={contact.whatsappUrl}

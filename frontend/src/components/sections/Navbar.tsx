@@ -5,12 +5,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, MapPin, X } from "lucide-react";
+import { useSite } from "@/components/fx/SiteProvider";
 import { SocialLinks } from "@/components/fx/SocialIcons";
-import { contact, navLinks } from "@/content/home";
+import { navLinks } from "@/content/home";
 
 const EASE = [0.76, 0, 0.24, 1] as const;
 
 export default function Navbar() {
+  const { contact } = useSite();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);

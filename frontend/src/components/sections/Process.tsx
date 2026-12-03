@@ -5,10 +5,10 @@ import { ArrowUpRight } from "lucide-react";
 import Eyebrow from "@/components/fx/Eyebrow";
 import Lines from "@/components/fx/Lines";
 import Magnetic from "@/components/fx/Magnetic";
-import { processSteps } from "@/content/home";
+import type { ProcessStep } from "@/lib/cms";
 import { clamp, delay, onScrollFrame } from "@/lib/scroll";
 
-export default function Process() {
+export default function Process({ steps: processSteps }: { steps: ProcessStep[] }) {
   const listRef = useRef<HTMLOListElement>(null);
   const fillRef = useRef<HTMLSpanElement>(null);
 

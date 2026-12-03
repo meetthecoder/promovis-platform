@@ -1,0 +1,585 @@
+{
+  "contact": {
+    "email": "contact@promovismarketing.com",
+    "phone": "+91 96642 45540",
+    "phoneHref": "tel:+919664245540",
+    "mapLabel": "Find us on Google Maps",
+    "mapUrl": "https://share.google/hmD5HePSRAxXZsF7r",
+    "whatsappUrl": "https://wa.me/919664245540?text=Hi%20Promovis!%20I'd%20like%20to%20talk%20about%20a%20project."
+  },
+  "socials": [
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/promovismarketing",
+      "icon": "instagram"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/people/PromoVis-Marketing/61569993772957/",
+      "icon": "facebook"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/company/promovismarketing/",
+      "icon": "linkedin"
+    }
+  ],
+  "marqueeWords": [
+    "Brand Strategy",
+    "Performance Marketing",
+    "Social Media",
+    "Content Production",
+    "Web Design",
+    "SEO",
+    "Paid Ads",
+    "Analytics"
+  ],
+  "manifesto": "We are Promovis — a marketing studio for brands that refuse to blend in. We fuse *strategy,* *design* and *data* into campaigns people remember, and growth you can actually *measure.*",
+  "stats": [
+    {
+      "value": 120,
+      "suffix": "+",
+      "label": "Campaigns launched"
+    },
+    {
+      "value": 35,
+      "suffix": "+",
+      "label": "Brands partnered"
+    },
+    {
+      "value": 3,
+      "suffix": "x",
+      "label": "Average ROAS uplift"
+    },
+    {
+      "value": 98,
+      "suffix": "%",
+      "label": "Client retention"
+    }
+  ],
+  "services": [
+    {
+      "title": "Brand Strategy",
+      "blurb": "Positioning, messaging and identity systems that give your brand an unmistakable point of view.",
+      "tags": [
+        "Positioning",
+        "Messaging",
+        "Visual identity",
+        "Brand guidelines"
+      ],
+      "icon": "compass"
+    },
+    {
+      "title": "Performance Marketing",
+      "blurb": "Paid search and paid social engineered around the only number that matters: profitable growth.",
+      "tags": [
+        "Meta Ads",
+        "Google Ads",
+        "Funnels",
+        "CRO"
+      ],
+      "icon": "trending"
+    },
+    {
+      "title": "Social Media",
+      "blurb": "Always-on content and community management that turns scrollers into followers and followers into fans.",
+      "tags": [
+        "Content calendar",
+        "Short-form video",
+        "Community",
+        "Influencers"
+      ],
+      "icon": "megaphone"
+    },
+    {
+      "title": "Content Production",
+      "blurb": "Photo, video and motion crafted for the feed, the ad and the homepage, all on brand and on time.",
+      "tags": [
+        "Shoots",
+        "Video editing",
+        "Motion graphics",
+        "Copywriting"
+      ],
+      "icon": "clapperboard"
+    },
+    {
+      "title": "Web Design & Development",
+      "blurb": "Fast, beautiful websites built to convert, and measured from the very first click.",
+      "tags": [
+        "UX / UI",
+        "Next.js",
+        "Landing pages",
+        "Analytics"
+      ],
+      "icon": "palette"
+    }
+  ],
+  "projects": [
+    {
+      "client": "Luxe Studios",
+      "title": "Rebrand & launch campaign",
+      "tags": [
+        "Branding",
+        "Social"
+      ],
+      "year": "2026",
+      "mark": "Lx",
+      "gradient": "radial-gradient(70% 70% at 30% 20%, #b67cff 0%, transparent 60%), linear-gradient(135deg, #3b0f73, #120a1f)"
+    },
+    {
+      "client": "Elevate Co.",
+      "title": "E-commerce growth engine",
+      "tags": [
+        "Performance",
+        "Web"
+      ],
+      "year": "2026",
+      "mark": "El",
+      "gradient": "radial-gradient(60% 60% at 70% 30%, #5eead4 0%, transparent 60%), linear-gradient(135deg, #0f3d3a, #07151a)"
+    },
+    {
+      "client": "Horizon Labs",
+      "title": "Product launch film",
+      "tags": [
+        "Content",
+        "Video"
+      ],
+      "year": "2025",
+      "mark": "Hz",
+      "gradient": "radial-gradient(70% 70% at 50% 80%, #ff7a45 0%, transparent 60%), linear-gradient(160deg, #3a0d1f, #120709)"
+    },
+    {
+      "client": "Northwind Coffee",
+      "title": "Always-on social",
+      "tags": [
+        "Social",
+        "Content"
+      ],
+      "year": "2025",
+      "mark": "Nw",
+      "gradient": "radial-gradient(60% 60% at 30% 70%, #fbbf24 0%, transparent 60%), linear-gradient(135deg, #3d2a0f, #140d05)"
+    },
+    {
+      "client": "Atlas Fitness",
+      "title": "Lead-generation funnel",
+      "tags": [
+        "Paid ads",
+        "CRO"
+      ],
+      "year": "2025",
+      "mark": "At",
+      "gradient": "radial-gradient(60% 60% at 70% 60%, #60a5fa 0%, transparent 60%), linear-gradient(135deg, #0f1f45, #070b16)"
+    }
+  ],
+  "processSteps": [
+    {
+      "title": "Discover",
+      "time": "Week 1",
+      "copy": "We dig into your brand, market, competitors and customers until we know exactly where the opportunity is.",
+      "points": [
+        "Brand & market audit",
+        "Audience research",
+        "Goals & KPIs"
+      ]
+    },
+    {
+      "title": "Strategize",
+      "time": "Week 2",
+      "copy": "A sharp plan: positioning, channel mix, creative direction and a budget built around results.",
+      "points": [
+        "Positioning",
+        "Channel plan",
+        "Creative direction"
+      ]
+    },
+    {
+      "title": "Create",
+      "time": "Weeks 3–5",
+      "copy": "Designers, writers and producers bring the strategy to life across every single touchpoint.",
+      "points": [
+        "Identity & design",
+        "Content production",
+        "Website & landing pages"
+      ]
+    },
+    {
+      "title": "Launch & Scale",
+      "time": "Ongoing",
+      "copy": "We go live, measure everything and keep optimizing so growth compounds month after month.",
+      "points": [
+        "Campaign launch",
+        "Testing & optimization",
+        "Monthly reporting"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Promovis transformed our online presence completely. Within one quarter our engagement had more than doubled, and it hasn't slowed down since.",
+      "name": "Sarah Mitchell",
+      "role": "CEO",
+      "company": "Luxe Studios"
+    },
+    {
+      "quote": "Working with Promovis felt like adding a senior team overnight. Their strategy is sharp and their creative is second to none.",
+      "name": "James Rivera",
+      "role": "Marketing Director",
+      "company": "Elevate Co."
+    },
+    {
+      "quote": "From the first workshop to launch day, every step was handled with precision and real creativity. Our brand finally looks like who we are.",
+      "name": "Elena Chen",
+      "role": "Founder",
+      "company": "Horizon Labs"
+    }
+  ],
+  "posts": [
+    {
+      "category": "Branding",
+      "title": "Why your brand needs a point of view, not just a logo",
+      "read": "5 min read",
+      "date": "Nov 12, 2026",
+      "gradient": "radial-gradient(70% 70% at 25% 25%, #b67cff 0%, transparent 60%), linear-gradient(135deg, #2a0b52, #0e0816)"
+    },
+    {
+      "category": "Performance",
+      "title": "The creative-first approach to paid social",
+      "read": "7 min read",
+      "date": "Oct 28, 2026",
+      "gradient": "radial-gradient(70% 70% at 75% 30%, #5eead4 0%, transparent 60%), linear-gradient(135deg, #0b2e2c, #060f12)"
+    },
+    {
+      "category": "Social",
+      "title": "Short-form video: a playbook for small teams",
+      "read": "4 min read",
+      "date": "Oct 9, 2026",
+      "gradient": "radial-gradient(70% 70% at 50% 75%, #ff7a45 0%, transparent 60%), linear-gradient(135deg, #3a0d1f, #120709)"
+    }
+  ],
+  "caseStudies": [
+    {
+      "slug": "dr-shubhra-sharma",
+      "client": "Dr. Shubhra Sharma",
+      "role": "Head & Neck Cancer Surgeon",
+      "location": "Jaipur, Rajasthan",
+      "industry": "Healthcare",
+      "title": "A clearer digital voice for specialist cancer care",
+      "year": "2026",
+      "status": "In progress",
+      "theme": {
+        "bg": "#f6efe7",
+        "ink": "#2b1520",
+        "accent": "#642b43",
+        "soft": "#b97880"
+      },
+      "palette": [
+        {
+          "name": "Warm ivory",
+          "hex": "#F6EFE7"
+        },
+        {
+          "name": "Deep burgundy",
+          "hex": "#642B43"
+        },
+        {
+          "name": "Dusty rose",
+          "hex": "#B97880"
+        }
+      ],
+      "brief": "An independent, surgeon-led brand that makes information about oral and head-and-neck cancer easy for patients and families to understand — warning signs, tobacco risks, biopsy, treatment and recovery — while encouraging timely medical assessment.",
+      "approach": "We built the brand from the inside out: a clear position, a calm visual language, a content plan for real patient questions, and website copy that carries the same voice everywhere.",
+      "audience": [
+        "Patients",
+        "Families",
+        "Caregivers"
+      ],
+      "services": [
+        "Brand Direction",
+        "Content Strategy",
+        "Medical Copywriting",
+        "Social Graphics",
+        "Reel Creative Direction",
+        "AI-Assisted Imagery",
+        "Website Content & UX Support"
+      ],
+      "facts": [
+        {
+          "value": "10",
+          "label": "Workstreams"
+        },
+        {
+          "value": "8",
+          "label": "Content themes"
+        },
+        {
+          "value": "7",
+          "label": "Services"
+        },
+        {
+          "value": "1",
+          "label": "Live website"
+        }
+      ],
+      "journey": [
+        {
+          "title": "Finding the voice",
+          "copy": "Before any design, we defined who the brand is: an independent, surgeon-led identity that always puts the patient first.",
+          "items": [
+            {
+              "label": "Brand positioning & messages",
+              "status": "Drafted"
+            }
+          ],
+          "visual": {
+            "kind": "identity",
+            "name": "Dr. Shubhra Sharma",
+            "role": "Head & Neck Cancer Surgeon",
+            "location": "Jaipur",
+            "tags": [
+              "Independent",
+              "Surgeon-led",
+              "Patient-first"
+            ]
+          }
+        },
+        {
+          "title": "Shaping the look",
+          "copy": "A calm, editorial look that feels trustworthy rather than clinical: warm ivory, deep burgundy and dusty rose, with clear rules for type and artwork.",
+          "items": [
+            {
+              "label": "Visual identity guidance",
+              "status": "Drafted"
+            }
+          ],
+          "visual": {
+            "kind": "palette",
+            "logoNote": "Lotus & ribbon logo direction",
+            "typeNote": "Editorial serif typography"
+          }
+        },
+        {
+          "title": "Planning the conversation",
+          "copy": "Content pillars built around the questions patients actually ask, for audiences across Jaipur and neighbouring states, in a calm and compassionate tone.",
+          "items": [
+            {
+              "label": "Social media content strategy",
+              "status": "Drafted"
+            }
+          ],
+          "visual": {
+            "kind": "strategy",
+            "pillars": [
+              "Warning signs",
+              "Tobacco & prevention",
+              "Diagnosis & biopsy",
+              "Treatment & reassurance",
+              "Everyday mouth concerns",
+              "Awareness days"
+            ],
+            "regions": [
+              "Jaipur",
+              "Rajasthan",
+              "Uttar Pradesh",
+              "Madhya Pradesh"
+            ],
+            "tone": [
+              "Calm",
+              "Compassionate",
+              "Medically responsible"
+            ]
+          }
+        },
+        {
+          "title": "Writing the words",
+          "copy": "Reel hooks, scripts and captions in English and Hinglish, with patient-friendly wording, search-friendly keywords and clear calls to action.",
+          "items": [
+            {
+              "label": "Reel concepts & script support",
+              "status": "Drafted"
+            },
+            {
+              "label": "Captions & search-oriented copy",
+              "status": "Drafted"
+            }
+          ],
+          "visual": {
+            "kind": "copy",
+            "hooks": [
+              "Does a biopsy spread cancer?",
+              "The 1-minute mouth self-check",
+              "Five steps to quit gutkha",
+              "A cancer diagnosis is not the end"
+            ],
+            "languages": [
+              "English",
+              "Hinglish"
+            ]
+          }
+        },
+        {
+          "title": "Designing the visuals",
+          "copy": "Intro graphics, an educational carousel, awareness-day creative and medical illustrations — plus detailed briefs for every 9:16 Reel cover.",
+          "items": [
+            {
+              "label": "Social graphics & AI imagery",
+              "status": "Completed"
+            },
+            {
+              "label": "Reel-cover creative direction",
+              "status": "Drafted"
+            }
+          ],
+          "visual": {
+            "kind": "creatives",
+            "cards": [
+              {
+                "kicker": "Intro Reel cover",
+                "title": "Meet Dr. Shubhra Sharma",
+                "format": "9:16"
+              },
+              {
+                "kicker": "Page orientation",
+                "title": "What to expect on this page",
+                "format": "4:5"
+              },
+              {
+                "kicker": "Educational carousel",
+                "title": "What is a biopsy?",
+                "format": "4:5"
+              },
+              {
+                "kicker": "Awareness poster",
+                "title": "National Cancer Awareness Day",
+                "format": "4:5"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Building the website",
+          "copy": "Website copy rewritten section by section and a reviewed theme, so the live site speaks in the same voice as the social content.",
+          "items": [
+            {
+              "label": "WordPress content & page support",
+              "status": "In progress"
+            },
+            {
+              "label": "Website scope documentation",
+              "status": "Drafted"
+            }
+          ],
+          "visual": {
+            "kind": "website",
+            "url": "drshubhrasharma.in",
+            "sections": [
+              "Hero",
+              "About",
+              "Expertise",
+              "Career",
+              "Contact",
+              "Footer"
+            ]
+          }
+        },
+        {
+          "title": "Preparing the channels",
+          "copy": "Profile copy, descriptions and content recommendations so every channel introduces the doctor in the same clear way.",
+          "items": [
+            {
+              "label": "Social profile & channel copy",
+              "status": "Drafted"
+            }
+          ],
+          "visual": {
+            "kind": "channels",
+            "channels": [
+              "Instagram",
+              "Facebook",
+              "YouTube"
+            ]
+          }
+        }
+      ],
+      "topics": [
+        {
+          "group": "Introduction",
+          "items": [
+            "Logo reveal",
+            "Meet Dr. Shubhra Sharma",
+            "What to expect on this page"
+          ]
+        },
+        {
+          "group": "Professional journey",
+          "items": [
+            "Why trust me?",
+            "Dentist to cancer surgeon?"
+          ]
+        },
+        {
+          "group": "Warning signs",
+          "items": [
+            "Persistent mouth ulcers",
+            "Five warning signs",
+            "1-minute mouth self-check"
+          ]
+        },
+        {
+          "group": "Prevention",
+          "items": [
+            "Supari & OSMF",
+            "Five steps to quit gutkha"
+          ]
+        },
+        {
+          "group": "Diagnosis",
+          "items": [
+            "What is a biopsy?",
+            "Does a biopsy spread cancer?"
+          ]
+        },
+        {
+          "group": "Reassurance",
+          "items": [
+            "A diagnosis is not the end",
+            "Treatment & reconstruction explained"
+          ]
+        },
+        {
+          "group": "Everyday concerns",
+          "items": [
+            "Sharp tooth & loose dentures",
+            "Earache & referred pain"
+          ]
+        },
+        {
+          "group": "Awareness",
+          "items": [
+            "National Cancer Awareness Day"
+          ]
+        }
+      ],
+      "standing": [
+        {
+          "label": "Website",
+          "value": "Live, with refinements underway",
+          "status": "In progress"
+        },
+        {
+          "label": "Social creative",
+          "value": "Graphics and illustrations delivered",
+          "status": "Completed"
+        },
+        {
+          "label": "Scripts & strategy",
+          "value": "Ready for production",
+          "status": "Drafted"
+        }
+      ],
+      "website": {
+        "label": "drshubhrasharma.in",
+        "href": "https://drshubhrasharma.in/"
+      }
+    }
+  ]
+}

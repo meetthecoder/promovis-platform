@@ -7,10 +7,10 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Eyebrow from "@/components/fx/Eyebrow";
 import Lines from "@/components/fx/Lines";
 import Magnetic from "@/components/fx/Magnetic";
-import { projects } from "@/content/home";
+import type { Project } from "@/lib/cms";
 import { onScrollFrame, stickyProgress } from "@/lib/scroll";
 
-export default function Work() {
+export default function Work({ projects }: { projects: Project[] }) {
   const sectionRef = useRef<HTMLElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLSpanElement>(null);
@@ -84,7 +84,13 @@ export default function Work() {
           </div>
 
           {projects.map((p, i) => (
-            <a key={p.client} href="#" data-cursor="View" className="group block w-[78vw] shrink-0 md:w-[44vw]">
+            <a
+              key={`${p.client}-${i}`}
+              href={p.link || "/portfolio"}
+              {...(p.link?.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              data-cursor="View"
+              className="group block w-[78vw] shrink-0 md:w-[44vw]"
+            >
               <div className="relative aspect-[4/5] overflow-hidden rounded-[24px] md:aspect-[16/11] md:rounded-[32px]">
                 <div data-parallax className="absolute inset-0 will-change-transform" style={{ transform: "scale(1.2)" }}>
                   {p.image ? (
@@ -147,7 +153,7 @@ export default function Work() {
           <span className="block h-px flex-1 overflow-hidden bg-white/10">
             <span ref={barRef} className="block h-full w-full origin-left bg-brand-light" style={{ transform: "scaleX(0)" }} />
           </span>
-          <span className="font-mono text-xs text-white/40">0{projects.length}</span>
+          <span className="font-mono text-xs text-white/40">{String(projects.length).padStart(2, "0")}</span>
         </div>
       </div>
     </section>
